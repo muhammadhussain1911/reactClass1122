@@ -1,0 +1,4 @@
+go to next file: ./
+go to outside folder: ../
+go to next folder: ./"folderName"
+another folder path: 

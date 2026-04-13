@@ -1,0 +1,12 @@
+{
+  "bank1": {
+    "bankName": "Habib Bank",
+    "branchCode": "123",
+    "city": "Karachi"
+  },
+  "bank2": {
+    "bankName": "Habib Bank",
+    "branchCode": "123",
+    "city": "Karachi"
+  }
+}
